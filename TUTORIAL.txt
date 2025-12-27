@@ -1,0 +1,13 @@
+1. masukan prompt yang tadi ke chatgpt dan kalian ingin buat apa nnti akan di generate oleh chatgpt nya
+2. setelah itu masukan ke figma ai kalo sudah fiksasi
+3. setelah memasukan ke figma ai dan di rasa sudah pas dnegan keinginan kalian, download dalam bentuk codingan
+4. masukan ke folder khusus codingan
+5. extract dan jalankan "npm install"
+6. setelah itu coba running di website
+7. masuk ke software antigravity IDE
+8. maksimalkan disana dengan memasukan prompt
+9. setelah dirasa cukup, suruh agent ai untuk persiapkan vercel.json untuk memudahkan proses upload vercel
+10. upload GitHub
+11. buat akun vercel dan hubungkan dengan akun GitHub
+12. run project yang sudah di upload di GitHub
+13. done
